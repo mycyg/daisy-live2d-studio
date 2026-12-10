@@ -886,11 +886,11 @@ def main():
 
     parts_spec = [
         ("back_hair", "Back Curly Hair (3-Step)", "后发卷发底层（三段摆锤）", "hair", 0, to_canvas_norm(512, 310, HW, HH, HEAD_BOX), 16, 14, None),
-        ("skirt_petticoat", "Lace Petticoat Ruffle", "蕾丝裙撑衬裙（布料物理）", "body", 1, [0.5, round(980.0 / CANVAS_H, 6)], 14, 10, None),
-        ("arm_R", "Right Arm & Puff Sleeve", "右臂与灯笼袖（肩关节）", "body", 2, [round(375.0 / CANVAS_W, 6), round(455.0 / CANVAS_H, 6)], 10, 14, None),
-        ("arm_L", "Left Arm & Puff Sleeve", "左臂与灯笼袖（肩关节）", "body", 3, [round(633.0 / CANVAS_W, 6), round(455.0 / CANVAS_H, 6)], 10, 14, None),
-        ("body_inner", "Inner Blouse, Neck & Boots", "内搭躯干、高领与短靴", "body", 4, neck_pivot, 16, 36, None),
-        ("neck_shadow", "Dynamic Chin Shadow", "动态下颌颈影", "body", 5, [0.5, round(344.0 / CANVAS_H, 6)], 6, 4, "body_inner"),
+        ("arm_R", "Right Arm & Puff Sleeve", "右臂与灯笼袖（肩关节）", "body", 1, [round(375.0 / CANVAS_W, 6), round(455.0 / CANVAS_H, 6)], 10, 14, None),
+        ("arm_L", "Left Arm & Puff Sleeve", "左臂与灯笼袖（肩关节）", "body", 2, [round(633.0 / CANVAS_W, 6), round(455.0 / CANVAS_H, 6)], 10, 14, None),
+        ("body_inner", "Inner Blouse, Neck & Boots", "内搭躯干、高领与短靴", "body", 3, neck_pivot, 16, 36, None),
+        ("neck_shadow", "Dynamic Chin Shadow", "动态下颌颈影", "body", 4, [0.5, round(344.0 / CANVAS_H, 6)], 6, 4, "body_inner"),
+        ("skirt_petticoat", "Lace Petticoat Ruffle", "蕾丝裙撑衬裙（布料物理）", "body", 5, [0.5, round(980.0 / CANVAS_H, 6)], 14, 10, None),
         ("skirt_main", "Cream Filigree Pleated Skirt", "奶油色金纹百褶主裙摆", "body", 6, [0.5, round(660.0 / CANVAS_H, 6)], 16, 16, None),
         ("overskirt_R", "Right Layered Overskirt", "右侧棕橙金纹外裙片", "body", 7, [round(458.0 / CANVAS_W, 6), round(665.0 / CANVAS_H, 6)], 10, 14, None),
         ("overskirt_L", "Left Layered Overskirt", "左侧棕橙金纹外裙片", "body", 8, [round(550.0 / CANVAS_W, 6), round(665.0 / CANVAS_H, 6)], 10, 14, None),

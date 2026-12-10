@@ -620,7 +620,7 @@ export class Live2DWebGLRenderer {
         const [wdx, wdy] = evalCubicWarpDelta(u, v, this.warpDx, this.warpDy);
         x += wdx;
         y += wdy;
-        [x, y] = evalBodyPoint(x, y, id === 'skirt_petticoat' ? 0.96 : 1.04, true);
+        [x, y] = evalBodyPoint(x, y, id === 'skirt_petticoat' ? 1.015 : 1.04, true);
       } else if (id === 'overskirt_R' || id === 'overskirt_L') {
         const isLeft = id === 'overskirt_L';
         const sideSign = isLeft ? 1 : -1;

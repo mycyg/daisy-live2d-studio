@@ -47,33 +47,11 @@
       "opacity": 1
     },
     {
-      "id": "skirt_petticoat",
-      "name": "Lace Petticoat Ruffle",
-      "nameZh": "蕾丝裙撑衬裙（布料物理）",
-      "group": "body",
-      "zIndex": 1,
-      "pivot": [
-        0.5,
-        0.546875
-      ],
-      "meshCols": 14,
-      "meshRows": 10,
-      "src": "./model/parts/skirt_petticoat.png",
-      "bounds": {
-        "x": 160.0,
-        "y": 954.67,
-        "w": 689.33,
-        "h": 394.67
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "arm_R",
       "name": "Right Arm & Puff Sleeve",
       "nameZh": "右臂与灯笼袖（肩关节）",
       "group": "body",
-      "zIndex": 2,
+      "zIndex": 1,
       "pivot": [
         0.372024,
         0.253906
@@ -95,7 +73,7 @@
       "name": "Left Arm & Puff Sleeve",
       "nameZh": "左臂与灯笼袖（肩关节）",
       "group": "body",
-      "zIndex": 3,
+      "zIndex": 2,
       "pivot": [
         0.627976,
         0.253906
@@ -117,7 +95,7 @@
       "name": "Inner Blouse, Neck & Boots",
       "nameZh": "内搭躯干、高领与短靴",
       "group": "body",
-      "zIndex": 4,
+      "zIndex": 3,
       "pivot": [
         0.5,
         0.216518
@@ -139,7 +117,7 @@
       "name": "Dynamic Chin Shadow",
       "nameZh": "动态下颌颈影",
       "group": "body",
-      "zIndex": 5,
+      "zIndex": 4,
       "pivot": [
         0.5,
         0.191964
@@ -156,6 +134,28 @@
       "visible": true,
       "opacity": 1,
       "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_petticoat",
+      "name": "Lace Petticoat Ruffle",
+      "nameZh": "蕾丝裙撑衬裙（布料物理）",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        0.5,
+        0.546875
+      ],
+      "meshCols": 14,
+      "meshRows": 10,
+      "src": "./model/parts/skirt_petticoat.png",
+      "bounds": {
+        "x": 160.0,
+        "y": 954.67,
+        "w": 689.33,
+        "h": 394.67
+      },
+      "visible": true,
+      "opacity": 1
     },
     {
       "id": "skirt_main",
