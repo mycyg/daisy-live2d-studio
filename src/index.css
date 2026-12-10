@@ -1,0 +1,339 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Live2D Studio — Material Design 3 + Apple HIG Design System
+   Warm Amber & Cream Victorian Palette
+   Seed Primary: #C85A17 (Amber Terracotta)
+   Secondary:    #8C5A3C (Warm Chocolate)
+   Tertiary:     #2D8A4E (Tracking Green)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* MD3 Tonal Palette — Light */
+  --md-sys-color-primary: #c45716;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #ffdfc8;
+  --md-sys-color-on-primary-container: #4a1c02;
+
+  --md-sys-color-secondary: #7a4e32;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #f5e2d3;
+  --md-sys-color-on-secondary-container: #381e0e;
+
+  --md-sys-color-tertiary: #238626;
+  --md-sys-color-tertiary-container: #cffad0;
+  --md-sys-color-on-tertiary-container: #073309;
+
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  /* MD3 Surface Hierarchy */
+  --md-sys-color-surface: #faf6f1;
+  --md-sys-color-surface-dim: #ede6dd;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #fbf8f4;
+  --md-sys-color-surface-container: #f3ede5;
+  --md-sys-color-surface-container-high: #ebe3d9;
+  --md-sys-color-surface-container-highest: #e2d8cc;
+
+  --md-sys-color-on-surface: #231a14;
+  --md-sys-color-on-surface-variant: #615247;
+  --md-sys-color-outline: #8c7b6e;
+  --md-sys-color-outline-variant: rgba(35, 26, 20, 0.1);
+
+  /* Apple HIG Materials & Vibrancy */
+  --hig-glass-bg: rgba(255, 252, 248, 0.78);
+  --hig-glass-elevated: rgba(255, 252, 248, 0.90);
+  --hig-glass-border: rgba(255, 255, 255, 0.72);
+  --hig-separator: rgba(35, 26, 20, 0.08);
+  --hig-shadow-sm: 0 1px 2px rgba(35, 20, 10, 0.06), 0 1px 3px rgba(35, 20, 10, 0.04);
+  --hig-shadow-md: 0 8px 28px -6px rgba(35, 20, 10, 0.09), 0 2px 6px rgba(35, 20, 10, 0.04);
+  --hig-shadow-lg: 0 18px 48px -12px rgba(35, 20, 10, 0.14), 0 4px 12px rgba(35, 20, 10, 0.05);
+
+  /* Stage Backdrop */
+  --stage-radial-a: #fffcf8;
+  --stage-radial-b: #f1e8dc;
+  --stage-grid: rgba(196, 87, 22, 0.065);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* MD3 Tonal Palette — Dark */
+  --md-sys-color-primary: #ffb68a;
+  --md-sys-color-on-primary: #4e1e02;
+  --md-sys-color-primary-container: #7c350c;
+  --md-sys-color-on-primary-container: #ffdfc8;
+
+  --md-sys-color-secondary: #e2be9f;
+  --md-sys-color-on-secondary: #3f2412;
+  --md-sys-color-secondary-container: #583823;
+  --md-sys-color-on-secondary-container: #f5e2d3;
+
+  --md-sys-color-tertiary: #6ef24c;
+  --md-sys-color-tertiary-container: #144d17;
+  --md-sys-color-on-tertiary-container: #cffad0;
+
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  /* MD3 Surface Hierarchy */
+  --md-sys-color-surface: #14110f;
+  --md-sys-color-surface-dim: #0f0d0b;
+  --md-sys-color-surface-container-lowest: #0d0b09;
+  --md-sys-color-surface-container-low: #1b1714;
+  --md-sys-color-surface-container: #221d19;
+  --md-sys-color-surface-container-high: #2b2520;
+  --md-sys-color-surface-container-highest: #362f29;
+
+  --md-sys-color-on-surface: #f7efe8;
+  --md-sys-color-on-surface-variant: #bfb0a3;
+  --md-sys-color-outline: #85766a;
+  --md-sys-color-outline-variant: rgba(247, 239, 232, 0.11);
+
+  /* Apple HIG Dark Frosted Materials */
+  --hig-glass-bg: rgba(27, 23, 20, 0.76);
+  --hig-glass-elevated: rgba(34, 29, 25, 0.86);
+  --hig-glass-border: rgba(255, 240, 224, 0.1);
+  --hig-separator: rgba(255, 240, 224, 0.08);
+  --hig-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --hig-shadow-md: 0 10px 30px -6px rgba(0, 0, 0, 0.48);
+  --hig-shadow-lg: 0 24px 60px -12px rgba(0, 0, 0, 0.68);
+
+  /* Stage Backdrop */
+  --stage-radial-a: #241d17;
+  --stage-radial-b: #110e0c;
+  --stage-grid: rgba(255, 182, 138, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+  background-color: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-mono-num {
+  font-family: "SF Mono", "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Apple HIG Frosted Glass Panel */
+.hig-material {
+  background: var(--hig-glass-bg);
+  backdrop-filter: blur(24px) saturate(185%);
+  -webkit-backdrop-filter: blur(24px) saturate(185%);
+  border: 1px solid var(--hig-glass-border);
+  box-shadow: var(--hig-shadow-md);
+}
+
+.hig-material-elevated {
+  background: var(--hig-glass-elevated);
+  backdrop-filter: blur(32px) saturate(200%);
+  -webkit-backdrop-filter: blur(32px) saturate(200%);
+  border: 1px solid var(--hig-glass-border);
+  box-shadow: var(--hig-shadow-lg);
+}
+
+/* MD3 Expressive State Layer */
+.md3-interactive {
+  position: relative;
+  transition:
+    background-color 180ms cubic-bezier(0.2, 0, 0, 1),
+    transform 160ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 180ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 180ms ease;
+}
+
+.md3-interactive:active {
+  transform: scale(0.98);
+}
+
+/* Tactile MD3 + Apple HIG Precision Range Slider */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+
+input[type="range"].studio-slider:focus {
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--md-sys-color-surface-container-highest);
+}
+
+input[type="range"].studio-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--md-sys-color-surface-container-highest);
+}
+
+input[type="range"].studio-slider--overlay::-webkit-slider-runnable-track {
+  background: transparent;
+}
+
+input[type="range"].studio-slider--overlay::-moz-range-track {
+  background: transparent;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--md-sys-color-primary);
+  border: 2.5px solid var(--md-sys-color-surface-container-lowest);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+  margin-top: -5px;
+  transition: transform 140ms cubic-bezier(0.2, 0, 0, 1), box-shadow 140ms ease;
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--md-sys-color-primary);
+  border: 2.5px solid var(--md-sys-color-surface-container-lowest);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+  transition: transform 140ms cubic-bezier(0.2, 0, 0, 1), box-shadow 140ms ease;
+}
+
+input[type="range"].studio-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.16);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--md-sys-color-primary) 18%, transparent);
+}
+
+input[type="range"].studio-slider:hover::-moz-range-thumb {
+  transform: scale(1.16);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--md-sys-color-primary) 18%, transparent);
+}
+
+input[type="range"].studio-slider:active::-webkit-slider-thumb {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 7px color-mix(in srgb, var(--md-sys-color-primary) 26%, transparent);
+}
+
+input[type="range"].studio-slider:active::-moz-range-thumb {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 7px color-mix(in srgb, var(--md-sys-color-primary) 26%, transparent);
+}
+
+/* Touch devices (iOS / Android): generous 44px-feel hit target & tactile thumb */
+@media (pointer: coarse) {
+  input[type="range"].studio-slider {
+    height: 30px;
+  }
+  input[type="range"].studio-slider::-webkit-slider-thumb {
+    width: 20px;
+    height: 20px;
+    margin-top: -7px;
+  }
+  input[type="range"].studio-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Mobile Sheet Spring Entrance */
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-sheet-enter {
+  animation: sheetSlideUp 220ms cubic-bezier(0.2, 0.9, 0.25, 1) forwards;
+}
+
+.safe-top {
+  padding-top: max(8px, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+}
+
+/* Subtle custom scrollbars (Apple HIG overlay style) */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--md-sys-color-on-surface) 16%, transparent);
+  border-radius: 999px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--md-sys-color-on-surface) 28%, transparent);
+}
+
+/* Transparent Checkerboard Backdrop */
+.checker-backdrop {
+  background-image:
+    linear-gradient(45deg, rgba(128, 138, 160, 0.14) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(128, 138, 160, 0.14) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(128, 138, 160, 0.14) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(128, 138, 160, 0.14) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+/* Studio Stage Blueprint Grid */
+.studio-stage-grid {
+  background-image:
+    radial-gradient(circle at 50% 42%, var(--stage-radial-a) 0%, var(--stage-radial-b) 100%);
+}
+
+.studio-stage-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--stage-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--stage-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 48%, black 35%, transparent 100%);
+}
