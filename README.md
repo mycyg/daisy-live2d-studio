@@ -34,4 +34,5 @@ npm run build
 ## 致谢与协议
 
 - 引擎架构与 Studio 交互设计参考自开源项目 [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)。
+- **兼容外部播放器**：导出的 54 层 `rig.json` 资产（含眼镜开关、6 层复合口型与星星眼）也可直接拖入开源 WebGL2 播放器 [LivLiv Player](https://github.com/livliv-dev/player) 的 [在线导入页](https://livliv-dev.github.io/player/example/import.html)（`@livliv-dev/player/import`，Apache-2.0 洁净室格式解析）试玩或导出 `.livliv`。
 - 本项目源代码遵循 [GNU AGPL-3.0](./LICENSE) 开源协议；第三方 MediaPipe 资产遵循上游 Apache-2.0 协议。
